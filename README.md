@@ -1,7 +1,7 @@
 <div align="center">
   <!-- هيدر متحرك باسمك وتخصصاتك -->
   <a href="https://github.com/mohamedismailismail">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2500&pause=1000&color=36BCF7&center=true&vcenter=true&width=600&height=70&lines=I'm+Mohamed+Ismail;Computer Engineering+Student;Data+Analytics+%26+Software;Competitive+Programmer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2500&pause=1000&color=36BCF7&center=true&vcenter=true&width=600&height=70&lines=I'm+Mohamed+Ismail;Computer+Engineering+Student;Data+Analytics+%26+Software;Competitive+Programmer" alt="Typing SVG" />
   </a>
   <br>
   <!-- أنيميشن مبرمج جذاب -->
